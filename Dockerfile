@@ -1,3 +1,3 @@
-FROM ubuntu/apache2
-
-COPY index.html /var/www/html/
+FROM httpd:alpine
+RUN sudo apk add --no-cache curl
+COPY index.html /usr/local/apache2/htdocs/
